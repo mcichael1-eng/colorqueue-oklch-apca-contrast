@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "license": "MIT",
+  "live_checker": "https://colorqueue.com/contrast-checker",
+  "disagreement_study": "https://colorqueue.com/guides/wcag-vs-apca-disagreement-audit-5-color-systems",
+  "pairs": [
+    {
+      "label": "Slate on Snow",
+      "fg": "#0F172A",
+      "bg": "#F8FAFC",
+      "wcag_ratio": 16.95,
+      "apca_lc": 103,
+      "polarity": "dark-on-light",
+      "status": "Pass AAA / APCA Fluent"
+    },
+    {
+      "label": "White on Cobalt",
+      "fg": "#FFFFFF",
+      "bg": "#0052CC",
+      "wcag_ratio": 7.45,
+      "apca_lc": -82,
+      "polarity": "light-on-dark",
+      "status": "Pass AAA / APCA Fluent"
+    },
+    {
+      "label": "Mint on Obsidian",
+      "fg": "#6EE7B7",
+      "bg": "#090D16",
+      "wcag_ratio": 13.48,
+      "apca_lc": -82,
+      "polarity": "light-on-dark",
+      "status": "Pass AAA / APCA Fluent"
+    },
+    {
+      "label": "White on Pure Orange (Classic WCAG/APCA Split)",
+      "fg": "#FFFFFF",
+      "bg": "#EA580C",
+      "wcag_ratio": 3.55,
+      "apca_lc": -60,
+      "polarity": "light-on-dark",
+      "status": "Fails WCAG AA Normal (3.55) / Borderline APCA Lc -60"
+    },
+    {
+      "label": "Black on Saturated Blue (Classic WCAG/APCA Split)",
+      "fg": "#000000",
+      "bg": "#1D4ED8",
+      "wcag_ratio": 3.16,
+      "apca_lc": 14,
+      "polarity": "dark-on-light",
+      "status": "Passes WCAG AA Large (3.16) / Severe APCA Fail (Lc 14)"
+    },
+    {
+      "label": "Low-Contrast Muted Slate",
+      "fg": "#94A3B8",
+      "bg": "#F1F5F9",
+      "wcag_ratio": 2.34,
+      "apca_lc": 36,
+      "polarity": "dark-on-light",
+      "status": "Fail WCAG & APCA (Requires OKLCH Auto-Fix)"
+    }
+  ]
+}
